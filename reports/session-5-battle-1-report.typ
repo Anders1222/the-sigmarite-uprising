@@ -17,8 +17,8 @@
 #battlefield-and-deployment[
   #photo-to-come[The table before the first turn.]
 
-  _Terrain, where the three supply stockpiles stood, with a photo or the
-  scenario map. Who set up where, and who took the first turn._
+  _Terrain, with a photo or the scenario map. Who set up where, and who
+  took the first turn._
 ]
 
 #the-battle[
@@ -36,8 +36,7 @@
 ]
 
 #the-result[
-  _Which side controlled each stockpile at the end, which were contested or
-  unclaimed, victory points if they were needed, and the state of both
+  _The victory points each side scored, who won, and the state of both
   armies at the end._
 ]
 
@@ -55,14 +54,14 @@
 ]
 
 #consequences[
-  _What this means for the campaign: how many advantages the Chaos Dwarfs
-  secured for the final battle, how many the Sigmarite Uprising gained from
-  the tribute the Tomb Kings carried away, and the hook into the next
-  battle. The session log in the Campaign Reference summarises this
+  _What this means for the campaign: whether the Chaos Dwarfs secured the
+  supplies and an advantage for the final battle, or the Tomb Kings carried
+  them away as tribute and handed the Sigmarite Uprising one, and the hook
+  into the next battle. The session log in the Campaign Reference summarises this
   section._
 ]
 
 #notes-from-the-table[
-  _Out of character: the rules questions that came up, how the objective
-  rules worked for new players, and anything to change next session._
+  _Out of character: the rules questions that came up, and anything to
+  change next session._
 ]
