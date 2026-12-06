@@ -7,6 +7,31 @@
     ([Chaos Dwarfs],),
     ([Tomb Kings],),
   ),
+  intro: [
+    #text(weight: 700, style: "normal", fill: iron)[From the journal of Zhaitrak the Meat Merchant:]
+
+    The dead have come up out of the ground. The sentries swear the host
+    marched out of the old tunnels beneath the deep pits, where not even the
+    overseers will walk. Nonsense. Those tunnels lead nowhere.
+
+    Wherever they came from, they are in a foul temper. They have burned
+    two of my waystations on the road to the supply depot, overturned every
+    wagon, broken open every crate and searched every corpse, then marched
+    on without taking so much as a copper.
+
+    This morning a herald came to the depot gate, a withered thing in gold
+    and linen, and spoke for its king at great length, returning again and
+    again to one word. My scribe says it means tribute, or possibly
+    restitution. Old Nehekharan, it seems, has no word for discount. It kept
+    pressing a hand to its own chest, where a breastplate ought to be, then
+    pointing at mine.
+
+    Whatever their king has lost, he thinks I have it. I have traded with
+    orcs, ogres and worse, but never with a corpse. Some thief has run up a debt in my name, and when I find them,
+    they will pay it in full. Until then, every crate in that depot is
+    spoken for: shackles, powder and rations for the campaign that will put
+    the slaves back in their chains. I do not pay tribute. I collect it.
+  ],
 )
 
 #armies[
