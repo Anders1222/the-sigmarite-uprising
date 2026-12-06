@@ -7,6 +7,7 @@
     ([Chaos Dwarfs],),
     ([Tomb Kings],),
   ),
+  art: "art/session-5-battle-1.png",
   intro: [
     #text(weight: 700, style: "normal", fill: iron)[From the journal of Zhaitrak the Meat Merchant:]
 
