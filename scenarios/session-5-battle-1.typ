@@ -76,19 +76,23 @@
   between the Chaos Dwarfs and the Sigmarite Uprising.
 
   #special-rule[The Tribute][
-    The victor decides the fate of the supply depot:
+    Only the Chaos Dwarfs have anything to gain from the supply depot, and
+    how much they keep depends on the margin of their victory, as defined
+    in the rulebook:
 
     #table(
       columns: (auto, 1fr),
       align: (left, left),
       table.header[Result][Campaign consequence],
-      [*Chaos Dwarf victory*], [The supplies are secured. The Chaos Dwarfs
-        gain one advantage to use in the final battle against the
-        uprising.],
-      [*Tomb King victory*], [The supplies are seized and carried away as
-        tribute. Their loss grants the Sigmarite Uprising one advantage in
-        the final battle.],
-      [*Draw*], [Neither faction gains a campaign advantage.],
+      [*Chaos Dwarf Marginal Victory*], [The depot holds and the supply
+        wagons roll out on time. The Chaos Dwarfs gain a deployment
+        advantage in the final battle against the uprising.],
+      [*Chaos Dwarf Solid Victory*], [The depot is saved intact, down to
+        the rare and exotic stock of Zhaitrak's private pens. The Chaos
+        Dwarfs gain a deployment advantage and an increased rare budget
+        in the final battle against the uprising.],
+      [*Tomb King victory or draw*], [The supplies are burned or carried
+        away as tribute. The Chaos Dwarfs gain nothing.],
     )
   ]
 ]

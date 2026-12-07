@@ -54,9 +54,10 @@
 ]
 
 #consequences[
-  _What this means for the campaign: whether the Chaos Dwarfs secured the
-  supplies and an advantage for the final battle, or the Tomb Kings carried
-  them away as tribute and handed the Sigmarite Uprising one, and the hook
+  _What this means for the campaign: whether the Chaos Dwarfs held the
+  depot and by what margin, a deployment advantage for the final battle and,
+  after a Solid Victory, an increased rare budget too, or whether the Tomb
+  Kings burned the supplies or carried them away as tribute, and the hook
   into the next battle. The session log in the Campaign Reference summarises this
   section._
 ]
