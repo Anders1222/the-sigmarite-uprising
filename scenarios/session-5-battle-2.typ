@@ -7,6 +7,7 @@
     ([The Empire],),
     ([Ogre Kingdoms],),
   ),
+  art: "art/session-5-battle-2.png",
   intro: [
     Our army is in tatters. Of the ones who broke their chains, braved the
     undead tombs and the terrible wasteland beyond, less than a third
