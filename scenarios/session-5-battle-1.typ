@@ -38,6 +38,9 @@
 #armies[
   *1,500 points* per side: Chaos Dwarfs against Tomb Kings.
 
+  The Tomb Kings army may take up to *30 points* of magic items on top of
+  its 1,500 points.
+
   Otherwise, campaign list rules apply:
   - No Lords
   - Up to 15% rare
